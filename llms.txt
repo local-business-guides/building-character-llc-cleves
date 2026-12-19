@@ -41,4 +41,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/building-character-llc-cleves/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/building-character-llc-cleves/news/rss.xml)
-- [Main resource site](https://building-character-cleves.localbusinesses1.chatgpt.site/news/2026-12-10-cleves-homeowners-get-new-contractor-guide-and-building/)
+- [Main resource site](https://building-character-cleves.localbusinesses1.chatgpt.site/news/2026-12-13-cleves-homeowners-can-explore-new-cincinnati-deck-builder/)
